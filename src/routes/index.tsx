@@ -11,8 +11,8 @@ import {
 } from "lucide-react";
 import { toast } from "sonner";
 
-import bgAsset from "@/assets/deposit-bg.png.asset.json";
-import slipAsset from "@/assets/payment-slip.png.asset.json";
+import bgUrl from "@/assets/deposit-bg.png";
+import slipUrl from "@/assets/payment-slip.png";
 import {
   Select,
   SelectContent,
@@ -164,7 +164,7 @@ function DepositPage() {
     <main className="min-h-screen bg-navy-deep">
       <div
         className="relative mx-auto min-h-screen w-full max-w-[430px] bg-background bg-cover bg-center px-[15px] pb-[26px]"
-        style={{ backgroundImage: `url(${bgAsset.url})`, backgroundSize: "100% 100%" }}
+        style={{ backgroundImage: `url(${bgUrl})`, backgroundSize: "100% 100%" }}
       >
         {/* Top bar */}
         <header className="relative mb-[4px] flex h-[50px] items-center justify-center pt-[6px]">
@@ -313,7 +313,7 @@ function DepositPage() {
                 </span>
               </button>
               <img
-                src={slipAsset.url}
+                src={slipUrl}
                 alt=""
                 width={1536}
                 height={1024}
